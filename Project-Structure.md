@@ -18,6 +18,6 @@ standfire
     |--pyfvs
         |--variant libraries
     |--scripts
-        |--miscellaneous scripts without a home
+        |--hobo scripts
     |--wfds.py
 ```
