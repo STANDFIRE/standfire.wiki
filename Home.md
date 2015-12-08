@@ -6,6 +6,6 @@ STANDFIRE - yes, all uppercase - is an open source platform for collaborative de
 
 #### [STANDFIRE Users Page](Users)
 
-#### [STANDFIRE Developers Page](Users)
+#### [STANDFIRE Developers Page](Developers)
 
 ***
