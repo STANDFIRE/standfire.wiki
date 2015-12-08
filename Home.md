@@ -1,4 +1,4 @@
-# Welcome to the STANDFIRE
+# Welcome to STANDFIRE
 
 STANDFIRE - yes, all uppercase - is an open source platform for collaborative development of wildland fire modeling and analysis tools.
 
