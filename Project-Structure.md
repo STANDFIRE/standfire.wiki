@@ -8,6 +8,9 @@ standfire
 |--README
 |--requirements.txt
 |--standfire
+    |--bin
+        |--fds_osx
+        |--fds_win
     |--capsis.py
     |--fuels.py
     |--intervene.py
@@ -15,6 +18,6 @@ standfire
     |--pyfvs
         |--variant libraries
     |--scripts
-        |--miscellaneous scripts with a home
+        |--miscellaneous scripts without a home
     |--wfds.py
 ```
