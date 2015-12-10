@@ -1,4 +1,3 @@
-## Coding conventions
 
 **Contents**
 * [Packages and Modules](#packages-and-modules)
