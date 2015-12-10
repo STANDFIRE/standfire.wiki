@@ -1,7 +1,7 @@
 ## Coding conventions
 
 Contents:
-[Link-name2](#Header1)
+[Link-name2](####Packages and Modules)
 
 The conventions we discuss here mostly align with [PEP 0008](https://www.python.org/dev/peps/pep-0008/), the standard style guide for Python code, and [PEP 0287](https://www.python.org/dev/peps/pep-0287/) - the reStructureText Docstring format. Since those documents are quite verbose, we'll cover a more project-specific convention and only tell you exactly what you need to know to get started developing new STANDFIRE tools.
 
