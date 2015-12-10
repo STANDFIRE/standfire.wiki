@@ -4,7 +4,7 @@ The conventions we discuss here mostly align with [PEP 0008](https://www.python.
 
 #### Packages and Modules
 
-Both package and modules names are all lowercase.  Use an underscore only if it improves readability. Subpackage name should follow the same convention.
+Both package and modules names are all lowercase.  Use an underscore only if it improves readability. Subpackage names should follow the same convention.
 
 ```
 standfire                   : package
@@ -164,7 +164,11 @@ def cool_function(a, b, c=5):
 
     :Examples:
     
-    >>> sum_abc = cool_function(a,b)    
+    >>> sum_abc = cool_function(a,b)   
+
+    .. warning:: it's a trap! 
     """
     return a + b + c
 ```
+
+#### Basic programming conventions
